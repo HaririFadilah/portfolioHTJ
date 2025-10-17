@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendidikan | Muhamad Hariri Fadilah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem('theme');
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (error) {
+                console.warn('Gagal membaca preferensi tema', error);
+            }
+        }());
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF7D2D',
+                        brandBlue: '#233C4B',
+                        sun: '#FAC846',
+                        olive: '#A0C382',
+                        patina: '#5F9B8C',
+                        dark: '#000000',
+                        light: '#ffffff'
+                    },
+                    fontFamily: {
+                        display: ['Poppins', 'ui-sans-serif', 'system-ui'],
+                        body: ['Inter', 'ui-sans-serif', 'system-ui']
+                    },
+                    boxShadow: {
+                        glow: '0 28px 70px -24px rgba(255, 125, 45, 0.45)',
+                        soft: '0 18px 44px -20px rgba(35, 60, 75, 0.35)'
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="font-body bg-light text-brandBlue transition-colors duration-300 dark:bg-dark dark:text-white">
+    <main class="mx-auto flex min-h-screen max-w-5xl flex-col gap-8 px-6 py-10 md:px-10 lg:px-12">
+        <header class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#FFF4E6] to-[#FFE0C7] p-8 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#151515] dark:to-[#1b1b1b]">
+            <span class="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary dark:bg-primary/25">
+                Education &amp; Certification
+            </span>
+            <h1 class="mt-4 font-display text-3xl font-semibold text-brandBlue dark:text-white">Pendidikan &amp; Pengembangan</h1>
+            <p class="mt-3 max-w-3xl text-sm text-brandBlue/80 dark:text-white/75">
+                Fondasi akademik dari Universitas Pamulang berpadu dengan sertifikasi industri dan pelatihan terfokus untuk mendukung kapabilitas saya dalam mengelola infrastruktur digital modern.
+            </p>
+        </header>
+
+        <section class="grid gap-6 md:grid-cols-2">
+            <article class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#EAF6FF] to-brandBlue/15 p-6 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#122230] dark:to-brandBlue/30">
+                <h2 class="font-display text-xl font-semibold text-brandBlue dark:text-white">Universitas Pamulang</h2>
+                <p class="text-sm text-brandBlue/60 dark:text-white/60">Sarjana Teknik Informatika · 2013 - 2017</p>
+                <p class="mt-3 text-sm text-brandBlue/80 dark:text-white/75">
+                    Fokus pada jaringan komputer, keamanan informasi, dan pengembangan perangkat lunak. Aktif dalam laboratorium jaringan dan komunitas teknologi kampus.
+                </p>
+                <ul class="mt-4 space-y-2 text-sm text-brandBlue/75 dark:text-white/70">
+                    <li>• Asisten laboratorium jaringan dan praktikum administrasi sistem.</li>
+                    <li>• Penelitian terkait optimasi routing pada jaringan kampus multi-site.</li>
+                    <li>• Ketua tim kompetisi IT Network &amp; Cybersecurity tingkat regional.</li>
+                </ul>
+            </article>
+
+            <article class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#FFF6E0] to-sun/25 p-6 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#1c1508] dark:to-sun/30">
+                <h2 class="font-display text-xl font-semibold text-brandBlue dark:text-white">Pembelajaran Berkelanjutan</h2>
+                <p class="text-sm text-brandBlue/60 dark:text-white/60">Sertifikasi &amp; Workshop Industri</p>
+                <div class="mt-4 space-y-4">
+                    <button class="accordion flex w-full items-center justify-between rounded-2xl border border-brandBlue/15 bg-white/85 px-4 py-3 text-left text-sm font-semibold text-brandBlue/80 transition hover:border-primary hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light dark:border-white/10 dark:bg-black/60 dark:text-white/75 dark:hover:border-primary dark:hover:bg-primary/20 dark:hover:text-primary dark:focus-visible:ring-offset-dark" data-target="cert-1" type="button" aria-expanded="false">
+                        <span>Cisco Certified Network Professional (CCNP)</span>
+                        <span aria-hidden="true">＋</span>
+                    </button>
+                    <div id="cert-1" class="hidden rounded-2xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#EAF6FF] to-brandBlue/15 p-4 text-sm text-brandBlue/80 dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#122230] dark:to-brandBlue/30 dark:text-white/75">
+                        <p>Mendalami advanced routing, switching, dan keamanan jaringan enterprise dengan studi kasus multi-vendor.</p>
+                    </div>
+
+                    <button class="accordion flex w-full items-center justify-between rounded-2xl border border-brandBlue/15 bg-white/85 px-4 py-3 text-left text-sm font-semibold text-brandBlue/80 transition hover:border-primary hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light dark:border-white/10 dark:bg-black/60 dark:text-white/75 dark:hover:border-primary dark:hover:bg-primary/20 dark:hover:text-primary dark:focus-visible:ring-offset-dark" data-target="cert-2" type="button" aria-expanded="false">
+                        <span>AWS Solutions Architect Associate</span>
+                        <span aria-hidden="true">＋</span>
+                    </button>
+                    <div id="cert-2" class="hidden rounded-2xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#FFF6E0] to-sun/25 p-4 text-sm text-brandBlue/80 dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#1c1508] dark:to-sun/30 dark:text-white/75">
+                        <p>Mendesain arsitektur cloud dengan pendekatan keamanan berlapis, automasi IaC, dan optimasi biaya operasional.</p>
+                    </div>
+
+                    <button class="accordion flex w-full items-center justify-between rounded-2xl border border-brandBlue/15 bg-white/85 px-4 py-3 text-left text-sm font-semibold text-brandBlue/80 transition hover:border-primary hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light dark:border-white/10 dark:bg-black/60 dark:text-white/75 dark:hover:border-primary dark:hover:bg-primary/20 dark:hover:text-primary dark:focus-visible:ring-offset-dark" data-target="cert-3" type="button" aria-expanded="false">
+                        <span>Certified Information Systems Security Professional (CISSP) – Coursework</span>
+                        <span aria-hidden="true">＋</span>
+                    </button>
+                    <div id="cert-3" class="hidden rounded-2xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#E9FAF4] to-patina/20 p-4 text-sm text-brandBlue/80 dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#0f1f1a] dark:to-patina/30 dark:text-white/75">
+                        <p>Mempersiapkan sertifikasi keamanan kelas dunia dengan fokus pada governance, risk, dan compliance.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#E9FAF4] to-patina/20 p-8 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#0f1f1a] dark:to-patina/30">
+            <h2 class="font-display text-2xl font-semibold text-brandBlue dark:text-white">Metode Belajar Favorit</h2>
+            <div class="mt-6 grid gap-6 md:grid-cols-3">
+                <div class="rounded-2xl border border-brandBlue/15 bg-white/85 p-5 text-sm text-brandBlue/75 shadow-sm dark:border-white/10 dark:bg-black/60 dark:text-white/70">
+                    <h3 class="font-semibold text-brandBlue dark:text-white">Hands-on Experiment</h3>
+                    <p class="mt-2 leading-relaxed">Lab pribadi dengan topologi jaringan virtual dan cluster Kubernetes mini untuk simulasi eksperimen.</p>
+                </div>
+                <div class="rounded-2xl border border-primary/25 bg-white/85 p-5 text-sm text-brandBlue/75 shadow-sm dark:border-white/10 dark:bg-black/60 dark:text-white/70">
+                    <h3 class="font-semibold text-brandBlue dark:text-white">Mentoring &amp; Komunitas</h3>
+                    <p class="mt-2 leading-relaxed">Aktif berbagi dan belajar di komunitas network engineer dan developer lokal maupun nasional.</p>
+                </div>
+                <div class="rounded-2xl border border-olive/25 bg-white/85 p-5 text-sm text-brandBlue/75 shadow-sm dark:border-white/10 dark:bg-black/60 dark:text-white/70">
+                    <h3 class="font-semibold text-brandBlue dark:text-white">Project-Based Learning</h3>
+                    <p class="mt-2 leading-relaxed">Menginisiasi proyek internal untuk menerapkan teknologi baru sebelum diadopsi secara luas.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        (function () {
+            const accordions = document.querySelectorAll('.accordion');
+
+            accordions.forEach((accordion) => {
+                accordion.addEventListener('click', () => {
+                    const targetId = accordion.dataset.target;
+                    const target = document.getElementById(targetId);
+                    const expanded = accordion.getAttribute('aria-expanded') === 'true';
+                    accordion.setAttribute('aria-expanded', String(!expanded));
+                    accordion.querySelector('span[aria-hidden="true"]').textContent = expanded ? '＋' : '－';
+                    target?.classList.toggle('hidden', expanded);
+                });
+            });
+
+            window.addEventListener('message', (event) => {
+                if (event.data?.type === 'theme') {
+                    const isDark = event.data.value === 'dark';
+                    document.documentElement.classList.toggle('dark', isDark);
+                    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+                }
+            });
+        }());
+    </script>
+</body>
+</html>

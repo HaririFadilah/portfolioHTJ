@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengalaman | Muhamad Hariri Fadilah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem('theme');
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (error) {
+                console.warn('Gagal membaca preferensi tema', error);
+            }
+        }());
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF7D2D',
+                        brandBlue: '#233C4B',
+                        sun: '#FAC846',
+                        olive: '#A0C382',
+                        patina: '#5F9B8C',
+                        dark: '#000000',
+                        light: '#ffffff'
+                    },
+                    fontFamily: {
+                        display: ['Poppins', 'ui-sans-serif', 'system-ui'],
+                        body: ['Inter', 'ui-sans-serif', 'system-ui']
+                    },
+                    boxShadow: {
+                        glow: '0 28px 70px -24px rgba(255, 125, 45, 0.45)',
+                        soft: '0 18px 44px -20px rgba(35, 60, 75, 0.35)'
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="font-body bg-light text-brandBlue transition-colors duration-300 dark:bg-dark dark:text-white">
+    <main class="mx-auto flex min-h-screen max-w-5xl flex-col gap-8 px-6 py-10 md:px-10 lg:px-12">
+        <header class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#FFF4E6] to-[#FFE0C7] p-8 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#151515] dark:to-[#1b1b1b]">
+            <span class="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary dark:bg-primary/25">
+                Leadership &amp; Operations
+            </span>
+            <h1 class="mt-4 font-display text-3xl font-semibold text-brandBlue dark:text-white">Rekam Jejak Profesional</h1>
+            <p class="mt-3 max-w-3xl text-sm text-brandBlue/80 dark:text-white/75">
+                Menjaga tulang punggung infrastruktur digital perusahaan melalui pendekatan manajemen operasi yang kolaboratif, berorientasi data, dan siap skala.
+            </p>
+        </header>
+
+        <section class="relative rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#F3FAFF] to-patina/20 p-8 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#111a1f] dark:to-patina/30">
+            <div class="absolute left-8 top-12 bottom-12 w-0.5 bg-gradient-to-b from-primary via-sun to-patina dark:from-primary/80 dark:via-sun/80 dark:to-patina/80"></div>
+            <div class="space-y-10">
+                <article class="relative pl-16">
+                    <div class="absolute left-6 top-0 flex h-10 w-10 items-center justify-center rounded-full border-4 border-white bg-primary text-sm font-semibold text-white shadow-lg shadow-primary/40 dark:border-dark">
+                        2022
+                    </div>
+                    <div class="rounded-3xl border border-brandBlue/15 bg-white/85 p-6 shadow-sm shadow-brandBlue/10 dark:border-white/10 dark:bg-black/60 dark:shadow-none">
+                        <div class="flex flex-wrap items-start justify-between gap-3">
+                            <div>
+                                <h2 class="font-display text-xl font-semibold text-brandBlue dark:text-white">Network Operation Manager</h2>
+                                <p class="text-sm text-brandBlue/60 dark:text-white/60">PT MYARSYILA INDONESIA INTERKONEKSI · 2022 - sekarang</p>
+                            </div>
+                            <button class="toggle-detail inline-flex items-center gap-2 rounded-xl border border-primary/40 bg-primary/15 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-primary transition hover:border-primary hover:bg-primary/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light dark:border-primary/40 dark:bg-primary/25 dark:text-primary-100 dark:hover:border-primary dark:hover:bg-primary/35 dark:focus-visible:ring-offset-dark" data-target="exp-1" type="button" aria-expanded="false">
+                                Detail
+                                <span aria-hidden="true">＋</span>
+                            </button>
+                        </div>
+                        <p class="mt-3 text-sm text-brandBlue/80 dark:text-white/75">
+                            Memimpin operasi jaringan nasional, memastikan performa dan keamanan infrastruktur backbone serta integrasi dengan layanan digital pelanggan.
+                        </p>
+                        <ul class="mt-4 grid gap-3 text-sm text-brandBlue/75 dark:text-white/70">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 text-primary">◉</span>
+                                <span>Mengelola tim operasi 24/7 dengan prosedur incident response terstandar dan dashboard real-time.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 text-primary">◉</span>
+                                <span>Menerapkan otomatisasi provisioning jaringan dan self-healing script untuk mengurangi MTTR hingga 45%.</span>
+                            </li>
+                        </ul>
+                        <div id="exp-1" class="mt-4 hidden space-y-4 rounded-2xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#FFF6E0] to-sun/20 p-5 text-sm text-brandBlue/80 shadow-inner dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#1c1508] dark:to-sun/25 dark:text-white/75">
+                            <div>
+                                <h3 class="text-xs font-semibold uppercase tracking-wide text-brandBlue/60 dark:text-white/60">Inisiatif Kunci</h3>
+                                <ul class="mt-2 space-y-2">
+                                    <li>• Perancangan ulang core network dengan arsitektur dual-core dan redundant path antar kota.</li>
+                                    <li>• Integrasi sistem log pusat menggunakan Elastic Stack untuk analitik keamanan berbasis AI.</li>
+                                    <li>• Pembuatan playbook operasional dan knowledge base interaktif untuk akselerasi onboarding engineer baru.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-xs font-semibold uppercase tracking-wide text-brandBlue/60 dark:text-white/60">Kolaborasi Lintas Tim</h3>
+                                <p class="mt-2 leading-relaxed">
+                                    Berkolaborasi dengan tim pengembangan aplikasi internal agar kapasitas jaringan mengikuti pertumbuhan transaksi digital sambil mengoordinasikan upgrade perangkat keras bersama vendor.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="relative pl-16">
+                    <div class="absolute left-6 top-0 flex h-10 w-10 items-center justify-center rounded-full border-4 border-white bg-patina text-sm font-semibold text-white shadow-lg shadow-patina/40 dark:border-dark">
+                        2018
+                    </div>
+                    <div class="rounded-3xl border border-brandBlue/15 bg-white/85 p-6 shadow-sm shadow-brandBlue/10 dark:border-white/10 dark:bg-black/60 dark:shadow-none">
+                        <div class="flex flex-wrap items-start justify-between gap-3">
+                            <div>
+                                <h2 class="font-display text-xl font-semibold text-brandBlue dark:text-white">Head Network Operation Center</h2>
+                                <p class="text-sm text-brandBlue/60 dark:text-white/60">PT KHAZANAH NET INDONESIA · 2018 - 2022</p>
+                            </div>
+                            <button class="toggle-detail inline-flex items-center gap-2 rounded-xl border border-patina/40 bg-patina/15 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-patina transition hover:border-patina hover:bg-patina/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-patina focus-visible:ring-offset-2 focus-visible:ring-offset-light dark:border-patina/35 dark:bg-patina/30 dark:text-patina/95 dark:focus-visible:ring-offset-dark" data-target="exp-2" type="button" aria-expanded="false">
+                                Detail
+                                <span aria-hidden="true">＋</span>
+                            </button>
+                        </div>
+                        <p class="mt-3 text-sm text-brandBlue/80 dark:text-white/75">
+                            Mengawal operasi NOC, memastikan kualitas layanan internet dan data center, sekaligus memimpin transformasi digital untuk monitoring terpadu.
+                        </p>
+                        <ul class="mt-4 grid gap-3 text-sm text-brandBlue/75 dark:text-white/70">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 text-patina">◉</span>
+                                <span>Merancang sistem early warning network dengan korelasi event otomatis.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 text-patina">◉</span>
+                                <span>Menjaga hubungan strategis dengan klien enterprise melalui laporan performa berkala dan sesi optimalisasi.</span>
+                            </li>
+                        </ul>
+                        <div id="exp-2" class="mt-4 hidden space-y-4 rounded-2xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#F3FAFF] to-patina/20 p-5 text-sm text-brandBlue/80 shadow-inner dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#101820] dark:to-patina/25 dark:text-white/75">
+                            <div>
+                                <h3 class="text-xs font-semibold uppercase tracking-wide text-brandBlue/60 dark:text-white/60">Pencapaian Utama</h3>
+                                <ul class="mt-2 space-y-2">
+                                    <li>• Menurunkan downtime rata-rata 60% melalui otomatisasi failover dan SOP recovery terpadu.</li>
+                                    <li>• Mengimplementasikan pelatihan rutin untuk tim NOC sehingga mempercepat respon insiden hingga 40%.</li>
+                                    <li>• Mengembangkan dashboard SLA berbasis web untuk transparansi kinerja layanan kepada stakeholder.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-xs font-semibold uppercase tracking-wide text-brandBlue/60 dark:text-white/60">Kolaborasi Eksternal</h3>
+                                <p class="mt-2 leading-relaxed">
+                                    Bekerjasama dengan principal perangkat jaringan untuk pilot project SD-WAN dan menyusun roadmap migrasi jaringan tradisional ke arsitektur software-defined.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#F5FFE9] to-olive/20 p-8 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#142110] dark:to-olive/30">
+            <h2 class="font-display text-2xl font-semibold text-brandBlue dark:text-white">Fokus Kepemimpinan</h2>
+            <div class="mt-6 grid gap-6 md:grid-cols-3">
+                <div class="rounded-2xl border border-brandBlue/15 bg-white/85 p-5 text-sm text-brandBlue/75 shadow-sm dark:border-white/10 dark:bg-black/60 dark:text-white/70">
+                    <h3 class="font-semibold text-brandBlue dark:text-white">Operational Excellence</h3>
+                    <p class="mt-2 leading-relaxed">Standardisasi SOP, dashboard real-time, dan post-mortem konstruktif untuk setiap insiden.</p>
+                </div>
+                <div class="rounded-2xl border border-sun/45 bg-white/85 p-5 text-sm text-brandBlue/75 shadow-sm dark:border-white/10 dark:bg-black/60 dark:text-white/70">
+                    <h3 class="font-semibold text-brandBlue dark:text-white">People Growth</h3>
+                    <p class="mt-2 leading-relaxed">Mendorong pembelajaran berkelanjutan, membangun jalur karier, dan mentoring teknis intensif.</p>
+                </div>
+                <div class="rounded-2xl border border-patina/40 bg-white/85 p-5 text-sm text-brandBlue/75 shadow-sm dark:border-white/10 dark:bg-black/60 dark:text-white/70">
+                    <h3 class="font-semibold text-brandBlue dark:text-white">Strategic Partnership</h3>
+                    <p class="mt-2 leading-relaxed">Menjaga hubungan dengan vendor dan klien kunci untuk memastikan roadmap teknologi selaras.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        (function () {
+            const toggleButtons = document.querySelectorAll('.toggle-detail');
+
+            toggleButtons.forEach((button) => {
+                button.addEventListener('click', () => {
+                    const targetId = button.dataset.target;
+                    const target = document.getElementById(targetId);
+                    const expanded = button.getAttribute('aria-expanded') === 'true';
+                    button.setAttribute('aria-expanded', String(!expanded));
+                    button.querySelector('span[aria-hidden="true"]').textContent = expanded ? '＋' : '－';
+                    target?.classList.toggle('hidden', expanded);
+                });
+            });
+
+            window.addEventListener('message', (event) => {
+                if (event.data?.type === 'theme') {
+                    const isDark = event.data.value === 'dark';
+                    document.documentElement.classList.toggle('dark', isDark);
+                    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+                }
+            });
+        }());
+    </script>
+</body>
+</html>

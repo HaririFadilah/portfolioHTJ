@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil | Muhamad Hariri Fadilah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem('theme');
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (error) {
+                console.warn('Gagal membaca preferensi tema', error);
+            }
+        }());
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF7D2D',
+                        brandBlue: '#233C4B',
+                        sun: '#FAC846',
+                        olive: '#A0C382',
+                        patina: '#5F9B8C',
+                        dark: '#000000',
+                        light: '#ffffff'
+                    },
+                    fontFamily: {
+                        display: ['Poppins', 'ui-sans-serif', 'system-ui'],
+                        body: ['Inter', 'ui-sans-serif', 'system-ui']
+                    },
+                    boxShadow: {
+                        glow: '0 28px 70px -24px rgba(255, 125, 45, 0.45)',
+                        soft: '0 18px 44px -20px rgba(35, 60, 75, 0.35)'
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="font-body bg-light text-brandBlue transition-colors duration-300 dark:bg-dark dark:text-white">
+    <main class="mx-auto flex min-h-screen max-w-5xl flex-col gap-10 px-6 py-10 md:px-10 lg:px-12">
+        <section class="relative overflow-hidden rounded-3xl border border-brandBlue/10 bg-gradient-to-br from-white via-[#FFF4E6] to-[#FFE0C7] p-8 shadow-soft transition hover:shadow-glow dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#161616] dark:to-[#1b1b1b]">
+            <div class="absolute inset-0 bg-gradient-to-br from-brandBlue/18 via-transparent to-primary/25 dark:from-brandBlue/30 dark:to-primary/30"></div>
+            <div class="relative z-10 grid gap-8 lg:grid-cols-5 lg:items-center">
+                <div class="lg:col-span-3 space-y-4">
+                    <span class="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-primary dark:bg-primary/25">
+                        Network Operation Manager · Cloud-ready Architect
+                    </span>
+                    <h2 class="font-display text-3xl font-semibold leading-tight text-brandBlue md:text-4xl dark:text-white">
+                        Mengorkestrasi jaringan dan aplikasi yang andal untuk bisnis yang terus bertumbuh.
+                    </h2>
+                    <p class="text-base text-brandBlue/80 dark:text-white/75">
+                        Saya adalah profesional jaringan yang berfokus pada keandalan, keamanan, dan skalabilitas infrastruktur.
+                        Dengan pendekatan end-to-end, saya memastikan aplikasi dan jaringan berjalan harmonis dari sisi desain hingga operasional harian.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <button class="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-light focus-visible:ring-primary dark:focus-visible:ring-offset-dark" type="button" onclick="window.parent.postMessage({ type: 'navigate', page: 'contact.html' }, '*');">
+                            Hubungi Saya
+                            <span aria-hidden="true">↗</span>
+                        </button>
+                        <button id="copyEmail" class="inline-flex items-center gap-2 rounded-xl border border-primary/60 bg-primary/10 px-5 py-3 text-sm font-semibold text-primary transition hover:bg-primary/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light dark:border-primary/50 dark:bg-primary/20 dark:text-primary-100 dark:focus-visible:ring-offset-dark" type="button">
+                            Salin Email
+                            <span aria-hidden="true">📮</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="lg:col-span-2">
+                    <div class="space-y-4 rounded-3xl border border-patina/35 bg-gradient-to-br from-white via-[#FDFBE9] to-patina/25 p-6 text-sm leading-relaxed text-brandBlue/80 shadow-inner dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#181818] dark:to-patina/25 dark:text-white/75">
+                        <h3 class="font-semibold text-brandBlue dark:text-white">Keunggulan Utama</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 text-lg text-sun">⚡</span>
+                                <span>Desain infrastruktur jaringan hybrid dengan SLA tinggi dan monitoring real-time.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 text-lg text-olive">🛡️</span>
+                                <span>Mengimplementasikan kebijakan keamanan terukur pada core network dan aplikasi web.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 text-lg text-patina">🧭</span>
+                                <span>Memimpin tim operasi jaringan lintas lokasi untuk memastikan kontinuitas bisnis.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div id="toast" role="status" class="pointer-events-none absolute right-4 top-4 hidden rounded-xl border border-olive/60 bg-olive/15 px-4 py-2 text-sm font-semibold text-olive shadow-lg shadow-olive/25 backdrop-blur dark:border-olive/40 dark:bg-olive/25 dark:text-white">
+                Email berhasil disalin.
+            </div>
+        </section>
+
+        <section class="grid gap-6 md:grid-cols-2">
+            <article class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#EAF6FF] to-brandBlue/10 p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-glow dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#101820] dark:to-brandBlue/30">
+                <h3 class="font-display text-xl font-semibold text-brandBlue dark:text-white">Jaringan Cerdas</h3>
+                <p class="mt-2 text-sm leading-relaxed text-brandBlue/80 dark:text-white/75">
+                    Mengelola backbone dan distribusi jaringan multi-site, termasuk automasi konfigurasi, BGP, dan high availability.
+                </p>
+                <ul class="mt-4 space-y-2 text-sm text-brandBlue/75 dark:text-white/70">
+                    <li>• Automation Toolkit: Ansible, Python, Netconf</li>
+                    <li>• Monitoring 24/7: Grafana, Zabbix, Prometheus</li>
+                    <li>• Hardening: Firewall policy orchestration &amp; zero-trust principles</li>
+                </ul>
+            </article>
+            <article class="rounded-3xl border border-primary/25 bg-gradient-to-br from-white via-[#FFF0E4] to-primary/15 p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-glow dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#1A120E] dark:to-primary/35">
+                <h3 class="font-display text-xl font-semibold text-brandBlue dark:text-white">Solusi Web Terintegrasi</h3>
+                <p class="mt-2 text-sm leading-relaxed text-brandBlue/80 dark:text-white/75">
+                    Membangun aplikasi web adaptif dan aman yang terintegrasi dengan layanan jaringan dan platform internal.
+                </p>
+                <ul class="mt-4 space-y-2 text-sm text-brandBlue/75 dark:text-white/70">
+                    <li>• Frontend: Tailwind, React, Alpine.js</li>
+                    <li>• Backend: Node.js, Laravel, REST &amp; GraphQL</li>
+                    <li>• DevOps: CI/CD, container orchestration, observability</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="rounded-3xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#F5FFE9] to-olive/20 p-8 shadow-soft dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#111911] dark:to-olive/30">
+            <h3 class="font-display text-2xl font-semibold text-brandBlue dark:text-white">Dampak Terukur</h3>
+            <div class="mt-6 grid gap-6 md:grid-cols-3">
+                <div class="relative overflow-hidden rounded-2xl border border-brandBlue/15 bg-gradient-to-br from-white via-[#EAF6FF] to-brandBlue/15 p-5 dark:border-white/10 dark:bg-gradient-to-br dark:from-black dark:via-[#15202B] dark:to-brandBlue/35">
+                    <p class="text-xs uppercase tracking-widest text-brandBlue/60 dark:text-white/60">Uptime</p>
+                    <p class="mt-3 font-display text-3xl font-semibold text-primary">99.95%</p>
+                    <p class="mt-2 text-sm text-brandBlue/75 dark:text-white/70">Rata-rata uptime jaringan backbone yang saya kelola.</p>
+                </div>
+                <div class="relative overflow-hidden rounded-2xl border border-sun/45 bg-gradient-to-br from-white via-[#FFF8DE] to-sun/20 p-5 dark:border-white/15 dark:bg-gradient-to-br dark:from-black dark:via-[#2A230F] dark:to-sun/35">
+                    <p class="text-xs uppercase tracking-widest text-brandBlue/60 dark:text-white/60">Optimasi</p>
+                    <p class="mt-3 font-display text-3xl font-semibold text-sun">30%</p>
+                    <p class="mt-2 text-sm text-brandBlue/75 dark:text-white/70">Pengurangan latency rata-rata melalui redesign core network.</p>
+                </div>
+                <div class="relative overflow-hidden rounded-2xl border border-patina/40 bg-gradient-to-br from-white via-[#E9FAF4] to-patina/20 p-5 dark:border-white/15 dark:bg-gradient-to-br dark:from-black dark:via-[#0F1F1A] dark:to-patina/35">
+                    <p class="text-xs uppercase tracking-widest text-brandBlue/60 dark:text-white/60">Tim</p>
+                    <p class="mt-3 font-display text-3xl font-semibold text-patina">20+</p>
+                    <p class="mt-2 text-sm text-brandBlue/75 dark:text-white/70">Engineer yang dibimbing langsung untuk kesiapan operasi 24/7.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        (function () {
+            const toast = document.getElementById('toast');
+            const copyEmailButton = document.getElementById('copyEmail');
+            let hideTimeout;
+
+            async function showToast(message) {
+                toast.textContent = message;
+                toast.classList.remove('hidden');
+                clearTimeout(hideTimeout);
+                hideTimeout = setTimeout(() => {
+                    toast.classList.add('hidden');
+                }, 2400);
+            }
+
+            copyEmailButton?.addEventListener('click', async () => {
+                const email = 'hariri.network@gmail.com';
+                try {
+                    if (navigator.clipboard?.writeText) {
+                        await navigator.clipboard.writeText(email);
+                    } else {
+                        const textarea = document.createElement('textarea');
+                        textarea.value = email;
+                        textarea.style.position = 'fixed';
+                        textarea.style.opacity = '0';
+                        document.body.appendChild(textarea);
+                        textarea.focus();
+                        textarea.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(textarea);
+                    }
+                    await showToast('Email berhasil disalin.');
+                } catch (error) {
+                    console.warn('Gagal menyalin email', error);
+                    await showToast('Salin email manual: hariri.network@gmail.com');
+                }
+            });
+
+            window.addEventListener('message', (event) => {
+                if (event.data?.type === 'theme') {
+                    const isDark = event.data.value === 'dark';
+                    document.documentElement.classList.toggle('dark', isDark);
+                    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+                }
+            });
+        }());
+    </script>
+</body>
+</html>
